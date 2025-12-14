@@ -6,6 +6,7 @@
 <body>
     <button onclick="showHello()">點擊我</button>
     <button onclick="showTest()">測試按鈕</button>
+    <button onclick="showBike()">腳踏車</button>
     <div id="message"></div>
     
     <script>
@@ -15,6 +16,19 @@
         
         function showTest() {
             document.getElementById('message').innerHTML = '這是測試網頁';
+        }
+        
+        function showBike() {
+            document.getElementById('message').innerHTML = `
+                <svg width="200" height="100">
+                    <circle cx="40" cy="70" r="25" fill="none" stroke="black" stroke-width="3"/>
+                    <circle cx="160" cy="70" r="25" fill="none" stroke="black" stroke-width="3"/>
+                    <line x1="40" y1="70" x2="100" y2="30" stroke="black" stroke-width="3"/>
+                    <line x1="100" y1="30" x2="160" y2="70" stroke="black" stroke-width="3"/>
+                    <line x1="100" y1="30" x2="100" y2="50" stroke="black" stroke-width="3"/>
+                    <line x1="85" y1="40" x2="115" y2="40" stroke="black" stroke-width="3"/>
+                </svg>
+            `;
         }
     </script>
 </body>
