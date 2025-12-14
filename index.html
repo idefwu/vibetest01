@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hello World 按鈕</title>
+</head>
+<body>
+    <button onclick="showHello()">點擊我</button>
+    <button onclick="showTest()">測試按鈕</button>
+    <div id="message"></div>
+    
+    <script>
+        function showHello() {
+            document.getElementById('message').innerHTML = 'HELLO WORLD';
+        }
+        
+        function showTest() {
+            document.getElementById('message').innerHTML = '這是測試網頁';
+        }
+    </script>
+</body>
+</html>
